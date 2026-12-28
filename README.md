@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/Nishtha2007-sharma"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Nishtha%20Sharma&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Software%20Developer%20%C2%B7%20Your%20Highlight&descSize=24&descAlignY=64" width="100%" alt="Nishtha Sharma, Software Developer" /></a>
+  <a href="https://github.com/Nishtha2007-sharma"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Nishtha%20Sharma&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Software%20Developer%20%C2%B7%20&descSize=24&descAlignY=64" width="100%" alt="Nishtha Sharma, Software Developer" /></a>
   <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+your+Building an Exoplanet Finder.;%3E+Exploring Machine Learning.;%3E+Solving DSA Problems Every Day." width="100%" alt="Your typing lines" />
 </p>
 
@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/number-what_it_means-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 1" />
-  <img src="https://img.shields.io/badge/number-what_it_means-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 2" />
-  <img src="https://img.shields.io/badge/number-what_it_means-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 3" />
+  <img src="https://img.shields.io/badge/number-what_it_means-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Building an Exoplanet Finder" />
+  <img src="https://img.shields.io/badge/number-what_it_means-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Exploring Machine Learning" />
+  <img src="https://img.shields.io/badge/number-what_it_means-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Solving DSA Problems Every Day" />
 </p>
 
 ## 🧬 about
