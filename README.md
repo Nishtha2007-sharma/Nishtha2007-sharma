@@ -1,7 +1,7 @@
 
 <p align="center">
-  <a href="https://github.com/Nishtha2007-sharma"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Your%20Name&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Your%20Role%20%C2%B7%20Your%20Highlight&descSize=24&descAlignY=64" width="100%" alt="Nishtha Sharma, Software developer" /></a>
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3EBuilding an Exoplanet Finder.;%3E+Exploring Machine Learning.;%3E+Practising DSA Every Day." width="100%" alt="Building an Exoplanet Finder.;Exploring Machine Learning.;Solving DSA Problems Every Day." />
+  <a href="https://github.com/Nishtha2007-sharma"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Nishtha%20Sharma&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=ML%20%26%20Software%20Developer%20%C2%B7%20Building%20an%20Exoplanet%20Finder&descSize=24&descAlignY=64" width="100%" alt="Nishtha Sharma, ML and Software Developer" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3EBuilding%20an%20Exoplanet%20Finder.;%3E%20Exploring%20Machine%20Learning.;%3E%20Practising%20DSA%20Every%20Day." width="100%" alt="Building an Exoplanet Finder; Exploring Machine Learning; Practising DSA Every Day" />
 </p>
 
 <p align="center">
@@ -90,19 +90,4 @@ me = {
   <a href="mailto:nishthashar2007@gmail.com"><img src="https://img.shields.io/badge/say_hi-A21517?style=for-the-badge" alt="Email me" /></a>
 </p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:A21517,100:0A0A0A&height=90&section=footer&text=your%20sign-off%20line&fontSize=30&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="Learning by building, growing by solving" /></p>
-
-<!--
-**Nishtha2007-sharma/Nishtha2007-sharma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:A21517,100:0A0A0A&height=90&section=footer&text=Always%20learning.%20Always%20building.%20Always%20curious.&fontSize=30&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="Always learning. Always building. Always curious." /></p>
